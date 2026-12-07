@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T11:40:09Z",
+  "checked_at": "2026-12-07T13:00:56Z",
   "key": {
     "status": "error",
     "message": "Unexpected HTTP 404 from NVD after 3 retries.",
@@ -8,7 +8,7 @@
   },
   "fetch": {
     "status": "skipped",
-    "ran_at": "2026-12-06T11:40:10Z",
+    "ran_at": "2026-12-07T13:00:57Z",
     "cve_count": 730,
     "message": "Fetch skipped: API key validation failed or NVD temporarily unreachable."
   }
